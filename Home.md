@@ -1,1 +1,1 @@
-Welcome to the stargate wiki!
+# [快速开始](https://github.com/ppdaicorp/stargate/wiki)
