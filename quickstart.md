@@ -81,7 +81,15 @@ npm run dev
 ```
 
 ### 后端服务
-进入gate-server目录，执行如下命令打包：
+进入gate-server目录
+
+
+把src/main/resources/stargate.sql导入到MySQL中
+
+修改src/main/resources/application.properties中的数据配置：spring.datasource.url，spring.datasource.spring.datasource.username，spring.datasource.password
+
+
+执行如下命令打包：
 ```xml
 mvn clean package -DskipTests=true
 java -jar gate-server
