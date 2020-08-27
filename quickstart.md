@@ -42,7 +42,7 @@ java -jar atlas.jar
 执行如下命令打包
 ```xml
 cd dockeryard
-mvn clean package -DskipTests=true
+mvn clean install -DskipTests=true
 ```
 运行命令启动服务
 ```xml
@@ -55,7 +55,7 @@ java -jar admin-0.0.1-SNAPSHOT.jar
 执行打包命令：
 ```xml
 cd dockeryard
-mvn clean package -DskipTests=true
+mvn clean install -DskipTests=true
 ```
 运行命令启动服务
 ```xml
