@@ -11,7 +11,7 @@ cd pauth/
 ```
 mvn validate
 mvn clean install -DskipTests
-cd auth-server/target && java -jar pauth.jar
+cd auth-server/target && java -jar pauth-server.jar
 ```
 正常启动后，pauth服务在8090端口
 
