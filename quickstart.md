@@ -18,6 +18,7 @@ cd auth-server/target && java -jar pauth-server.jar
 ## 安装atlas服务
 ```
 git clone https://github.com/ppdaicorp/atlas.git
+cd atlas
 ```
 把src/main/resources/atlas.sql导入到MySQL中
 
