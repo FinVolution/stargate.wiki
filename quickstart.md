@@ -1,7 +1,7 @@
 ## 安装pauth服务
 ```
 git clone https://github.com/ppdaicorp/pauth.git
-cd pauth/auth-server
+cd pauth/
 ```
 把src/main/resources/init.sql和src/main/resources/data.sql导入到MySQL中
 
