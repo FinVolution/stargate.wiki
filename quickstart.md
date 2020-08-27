@@ -46,7 +46,7 @@ cd dockeryard/
 修改src/main/resources/application.properties中的数据库配置（spring.datasource.url, spring.datasource.username, spring.datasource.password）为正确值
 执行如下命令打包
 ```xml
-cd dockeryard
+mvn validate
 mvn clean install -DskipTests=true
 ```
 运行命令启动服务
@@ -59,7 +59,7 @@ java -jar admin-0.0.1-SNAPSHOT.jar
 该项目，需要和docker registry一起使用，拦截push 和pull相关的请求，并对请求进行请求审计，对用户进行权限校验，镜像审计等功能
 执行打包命令：
 ```xml
-cd dockeryard
+mvn validate
 mvn clean install -DskipTests=true
 ```
 运行命令启动服务
