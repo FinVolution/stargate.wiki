@@ -33,6 +33,10 @@ java -jar atlas.jar
 正常启动后，atlas服务在8081端口
 
 ## 安装dockeryard服务
+```
+git clone https://github.com/ppdaicorp/dockeryard.git
+cd dockeryard/
+```
 ### admin
 该项目为镜像管理系统，提供了镜像的查看，清理等功能
 
