@@ -108,3 +108,4 @@ java -jar gate-server
 java -jar gate-server.jar
 ```
 访问localhost:8008就能访问stargate页面。
+初始登录用户名：admin 密码：nimda
